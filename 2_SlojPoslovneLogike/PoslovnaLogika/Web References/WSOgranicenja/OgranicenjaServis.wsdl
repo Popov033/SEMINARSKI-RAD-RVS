@@ -1,0 +1,1251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:tns="http://medicinski.rs/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" targetNamespace="http://medicinski.rs/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://medicinski.rs/">
+      <s:element name="MinBrojPacijenata">
+        <s:complexType />
+      </s:element>
+      <s:element name="MinBrojPacijenataResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="MinBrojPacijenataResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="MaxBrojPacijenata">
+        <s:complexType />
+      </s:element>
+      <s:element name="MaxBrojPacijenataResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="MaxBrojPacijenataResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PorukaUcesnici">
+        <s:complexType />
+      </s:element>
+      <s:element name="PorukaUcesniciResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PorukaUcesniciResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="MaxTrajanjeDana">
+        <s:complexType />
+      </s:element>
+      <s:element name="MaxTrajanjeDanaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="MaxTrajanjeDanaResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PorukaTrajanjeMax">
+        <s:complexType />
+      </s:element>
+      <s:element name="PorukaTrajanjeMaxResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PorukaTrajanjeMaxResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PorukaDatumRedosled">
+        <s:complexType />
+      </s:element>
+      <s:element name="PorukaDatumRedosledResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PorukaDatumRedosledResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PorukaDatumProslost">
+        <s:complexType />
+      </s:element>
+      <s:element name="PorukaDatumProslostResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PorukaDatumProslostResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DozvoliProslost">
+        <s:complexType />
+      </s:element>
+      <s:element name="DozvoliProslostResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="DozvoliProslostResult" type="s:boolean" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="MinNazivDuzina">
+        <s:complexType />
+      </s:element>
+      <s:element name="MinNazivDuzinaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="MinNazivDuzinaResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PorukaMinNaziv">
+        <s:complexType />
+      </s:element>
+      <s:element name="PorukaMinNazivResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PorukaMinNazivResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="MinLokacijaDuzina">
+        <s:complexType />
+      </s:element>
+      <s:element name="MinLokacijaDuzinaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="MinLokacijaDuzinaResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PorukaMinLokacija">
+        <s:complexType />
+      </s:element>
+      <s:element name="PorukaMinLokacijaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PorukaMinLokacijaResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="MinPacijenataHitno">
+        <s:complexType />
+      </s:element>
+      <s:element name="MinPacijenataHitnoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="MinPacijenataHitnoResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PorukaMinPacijenataHitno">
+        <s:complexType />
+      </s:element>
+      <s:element name="PorukaMinPacijenataHitnoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PorukaMinPacijenataHitnoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="MinRedniBroj">
+        <s:complexType />
+      </s:element>
+      <s:element name="MinRedniBrojResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="MinRedniBrojResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="MaxRedniBroj">
+        <s:complexType />
+      </s:element>
+      <s:element name="MaxRedniBrojResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="MaxRedniBrojResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PorukaRedniBrojOpseg">
+        <s:complexType />
+      </s:element>
+      <s:element name="PorukaRedniBrojOpsegResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PorukaRedniBrojOpsegResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="MaxCena">
+        <s:complexType />
+      </s:element>
+      <s:element name="MaxCenaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="MaxCenaResult" type="s:decimal" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PorukaCena">
+        <s:complexType />
+      </s:element>
+      <s:element name="PorukaCenaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PorukaCenaResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="KomentarObavezanZaOtkazanu">
+        <s:complexType />
+      </s:element>
+      <s:element name="KomentarObavezanZaOtkazanuResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="KomentarObavezanZaOtkazanuResult" type="s:boolean" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PorukaKomentarOtk">
+        <s:complexType />
+      </s:element>
+      <s:element name="PorukaKomentarOtkResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PorukaKomentarOtkResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DajPravilaCenovnika">
+        <s:complexType />
+      </s:element>
+      <s:element name="DajPravilaCenovnikaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DajPravilaCenovnikaResult" type="tns:ArrayOfPraviloCenovnikaDto" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfPraviloCenovnikaDto">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="PraviloCenovnikaDto" nillable="true" type="tns:PraviloCenovnikaDto" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="PraviloCenovnikaDto">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="OdCena" type="s:decimal" />
+          <s:element minOccurs="1" maxOccurs="1" name="DoCena" type="s:decimal" />
+          <s:element minOccurs="0" maxOccurs="1" name="Opis" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="JMBGDuzina">
+        <s:complexType />
+      </s:element>
+      <s:element name="JMBGDuzinaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="JMBGDuzinaResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PorukaJMBG">
+        <s:complexType />
+      </s:element>
+      <s:element name="PorukaJMBGResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PorukaJMBGResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="MinStarostGodina">
+        <s:complexType />
+      </s:element>
+      <s:element name="MinStarostGodinaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="MinStarostGodinaResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PorukaMinStarost">
+        <s:complexType />
+      </s:element>
+      <s:element name="PorukaMinStarostResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PorukaMinStarostResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="MaxStarostGodina">
+        <s:complexType />
+      </s:element>
+      <s:element name="MaxStarostGodinaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="MaxStarostGodinaResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PorukaMaxStarost">
+        <s:complexType />
+      </s:element>
+      <s:element name="PorukaMaxStarostResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PorukaMaxStarostResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TelefonRegex">
+        <s:complexType />
+      </s:element>
+      <s:element name="TelefonRegexResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="TelefonRegexResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PorukaOdeljenjeTelefon">
+        <s:complexType />
+      </s:element>
+      <s:element name="PorukaOdeljenjeTelefonResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PorukaOdeljenjeTelefonResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="EmailRegex">
+        <s:complexType />
+      </s:element>
+      <s:element name="EmailRegexResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="EmailRegexResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PorukaOdeljenjeEmail">
+        <s:complexType />
+      </s:element>
+      <s:element name="PorukaOdeljenjeEmailResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PorukaOdeljenjeEmailResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="MinBrojPacijenataSoapIn">
+    <wsdl:part name="parameters" element="tns:MinBrojPacijenata" />
+  </wsdl:message>
+  <wsdl:message name="MinBrojPacijenataSoapOut">
+    <wsdl:part name="parameters" element="tns:MinBrojPacijenataResponse" />
+  </wsdl:message>
+  <wsdl:message name="MaxBrojPacijenataSoapIn">
+    <wsdl:part name="parameters" element="tns:MaxBrojPacijenata" />
+  </wsdl:message>
+  <wsdl:message name="MaxBrojPacijenataSoapOut">
+    <wsdl:part name="parameters" element="tns:MaxBrojPacijenataResponse" />
+  </wsdl:message>
+  <wsdl:message name="PorukaUcesniciSoapIn">
+    <wsdl:part name="parameters" element="tns:PorukaUcesnici" />
+  </wsdl:message>
+  <wsdl:message name="PorukaUcesniciSoapOut">
+    <wsdl:part name="parameters" element="tns:PorukaUcesniciResponse" />
+  </wsdl:message>
+  <wsdl:message name="MaxTrajanjeDanaSoapIn">
+    <wsdl:part name="parameters" element="tns:MaxTrajanjeDana" />
+  </wsdl:message>
+  <wsdl:message name="MaxTrajanjeDanaSoapOut">
+    <wsdl:part name="parameters" element="tns:MaxTrajanjeDanaResponse" />
+  </wsdl:message>
+  <wsdl:message name="PorukaTrajanjeMaxSoapIn">
+    <wsdl:part name="parameters" element="tns:PorukaTrajanjeMax" />
+  </wsdl:message>
+  <wsdl:message name="PorukaTrajanjeMaxSoapOut">
+    <wsdl:part name="parameters" element="tns:PorukaTrajanjeMaxResponse" />
+  </wsdl:message>
+  <wsdl:message name="PorukaDatumRedosledSoapIn">
+    <wsdl:part name="parameters" element="tns:PorukaDatumRedosled" />
+  </wsdl:message>
+  <wsdl:message name="PorukaDatumRedosledSoapOut">
+    <wsdl:part name="parameters" element="tns:PorukaDatumRedosledResponse" />
+  </wsdl:message>
+  <wsdl:message name="PorukaDatumProslostSoapIn">
+    <wsdl:part name="parameters" element="tns:PorukaDatumProslost" />
+  </wsdl:message>
+  <wsdl:message name="PorukaDatumProslostSoapOut">
+    <wsdl:part name="parameters" element="tns:PorukaDatumProslostResponse" />
+  </wsdl:message>
+  <wsdl:message name="DozvoliProslostSoapIn">
+    <wsdl:part name="parameters" element="tns:DozvoliProslost" />
+  </wsdl:message>
+  <wsdl:message name="DozvoliProslostSoapOut">
+    <wsdl:part name="parameters" element="tns:DozvoliProslostResponse" />
+  </wsdl:message>
+  <wsdl:message name="MinNazivDuzinaSoapIn">
+    <wsdl:part name="parameters" element="tns:MinNazivDuzina" />
+  </wsdl:message>
+  <wsdl:message name="MinNazivDuzinaSoapOut">
+    <wsdl:part name="parameters" element="tns:MinNazivDuzinaResponse" />
+  </wsdl:message>
+  <wsdl:message name="PorukaMinNazivSoapIn">
+    <wsdl:part name="parameters" element="tns:PorukaMinNaziv" />
+  </wsdl:message>
+  <wsdl:message name="PorukaMinNazivSoapOut">
+    <wsdl:part name="parameters" element="tns:PorukaMinNazivResponse" />
+  </wsdl:message>
+  <wsdl:message name="MinLokacijaDuzinaSoapIn">
+    <wsdl:part name="parameters" element="tns:MinLokacijaDuzina" />
+  </wsdl:message>
+  <wsdl:message name="MinLokacijaDuzinaSoapOut">
+    <wsdl:part name="parameters" element="tns:MinLokacijaDuzinaResponse" />
+  </wsdl:message>
+  <wsdl:message name="PorukaMinLokacijaSoapIn">
+    <wsdl:part name="parameters" element="tns:PorukaMinLokacija" />
+  </wsdl:message>
+  <wsdl:message name="PorukaMinLokacijaSoapOut">
+    <wsdl:part name="parameters" element="tns:PorukaMinLokacijaResponse" />
+  </wsdl:message>
+  <wsdl:message name="MinPacijenataHitnoSoapIn">
+    <wsdl:part name="parameters" element="tns:MinPacijenataHitno" />
+  </wsdl:message>
+  <wsdl:message name="MinPacijenataHitnoSoapOut">
+    <wsdl:part name="parameters" element="tns:MinPacijenataHitnoResponse" />
+  </wsdl:message>
+  <wsdl:message name="PorukaMinPacijenataHitnoSoapIn">
+    <wsdl:part name="parameters" element="tns:PorukaMinPacijenataHitno" />
+  </wsdl:message>
+  <wsdl:message name="PorukaMinPacijenataHitnoSoapOut">
+    <wsdl:part name="parameters" element="tns:PorukaMinPacijenataHitnoResponse" />
+  </wsdl:message>
+  <wsdl:message name="MinRedniBrojSoapIn">
+    <wsdl:part name="parameters" element="tns:MinRedniBroj" />
+  </wsdl:message>
+  <wsdl:message name="MinRedniBrojSoapOut">
+    <wsdl:part name="parameters" element="tns:MinRedniBrojResponse" />
+  </wsdl:message>
+  <wsdl:message name="MaxRedniBrojSoapIn">
+    <wsdl:part name="parameters" element="tns:MaxRedniBroj" />
+  </wsdl:message>
+  <wsdl:message name="MaxRedniBrojSoapOut">
+    <wsdl:part name="parameters" element="tns:MaxRedniBrojResponse" />
+  </wsdl:message>
+  <wsdl:message name="PorukaRedniBrojOpsegSoapIn">
+    <wsdl:part name="parameters" element="tns:PorukaRedniBrojOpseg" />
+  </wsdl:message>
+  <wsdl:message name="PorukaRedniBrojOpsegSoapOut">
+    <wsdl:part name="parameters" element="tns:PorukaRedniBrojOpsegResponse" />
+  </wsdl:message>
+  <wsdl:message name="MaxCenaSoapIn">
+    <wsdl:part name="parameters" element="tns:MaxCena" />
+  </wsdl:message>
+  <wsdl:message name="MaxCenaSoapOut">
+    <wsdl:part name="parameters" element="tns:MaxCenaResponse" />
+  </wsdl:message>
+  <wsdl:message name="PorukaCenaSoapIn">
+    <wsdl:part name="parameters" element="tns:PorukaCena" />
+  </wsdl:message>
+  <wsdl:message name="PorukaCenaSoapOut">
+    <wsdl:part name="parameters" element="tns:PorukaCenaResponse" />
+  </wsdl:message>
+  <wsdl:message name="KomentarObavezanZaOtkazanuSoapIn">
+    <wsdl:part name="parameters" element="tns:KomentarObavezanZaOtkazanu" />
+  </wsdl:message>
+  <wsdl:message name="KomentarObavezanZaOtkazanuSoapOut">
+    <wsdl:part name="parameters" element="tns:KomentarObavezanZaOtkazanuResponse" />
+  </wsdl:message>
+  <wsdl:message name="PorukaKomentarOtkSoapIn">
+    <wsdl:part name="parameters" element="tns:PorukaKomentarOtk" />
+  </wsdl:message>
+  <wsdl:message name="PorukaKomentarOtkSoapOut">
+    <wsdl:part name="parameters" element="tns:PorukaKomentarOtkResponse" />
+  </wsdl:message>
+  <wsdl:message name="DajPravilaCenovnikaSoapIn">
+    <wsdl:part name="parameters" element="tns:DajPravilaCenovnika" />
+  </wsdl:message>
+  <wsdl:message name="DajPravilaCenovnikaSoapOut">
+    <wsdl:part name="parameters" element="tns:DajPravilaCenovnikaResponse" />
+  </wsdl:message>
+  <wsdl:message name="JMBGDuzinaSoapIn">
+    <wsdl:part name="parameters" element="tns:JMBGDuzina" />
+  </wsdl:message>
+  <wsdl:message name="JMBGDuzinaSoapOut">
+    <wsdl:part name="parameters" element="tns:JMBGDuzinaResponse" />
+  </wsdl:message>
+  <wsdl:message name="PorukaJMBGSoapIn">
+    <wsdl:part name="parameters" element="tns:PorukaJMBG" />
+  </wsdl:message>
+  <wsdl:message name="PorukaJMBGSoapOut">
+    <wsdl:part name="parameters" element="tns:PorukaJMBGResponse" />
+  </wsdl:message>
+  <wsdl:message name="MinStarostGodinaSoapIn">
+    <wsdl:part name="parameters" element="tns:MinStarostGodina" />
+  </wsdl:message>
+  <wsdl:message name="MinStarostGodinaSoapOut">
+    <wsdl:part name="parameters" element="tns:MinStarostGodinaResponse" />
+  </wsdl:message>
+  <wsdl:message name="PorukaMinStarostSoapIn">
+    <wsdl:part name="parameters" element="tns:PorukaMinStarost" />
+  </wsdl:message>
+  <wsdl:message name="PorukaMinStarostSoapOut">
+    <wsdl:part name="parameters" element="tns:PorukaMinStarostResponse" />
+  </wsdl:message>
+  <wsdl:message name="MaxStarostGodinaSoapIn">
+    <wsdl:part name="parameters" element="tns:MaxStarostGodina" />
+  </wsdl:message>
+  <wsdl:message name="MaxStarostGodinaSoapOut">
+    <wsdl:part name="parameters" element="tns:MaxStarostGodinaResponse" />
+  </wsdl:message>
+  <wsdl:message name="PorukaMaxStarostSoapIn">
+    <wsdl:part name="parameters" element="tns:PorukaMaxStarost" />
+  </wsdl:message>
+  <wsdl:message name="PorukaMaxStarostSoapOut">
+    <wsdl:part name="parameters" element="tns:PorukaMaxStarostResponse" />
+  </wsdl:message>
+  <wsdl:message name="TelefonRegexSoapIn">
+    <wsdl:part name="parameters" element="tns:TelefonRegex" />
+  </wsdl:message>
+  <wsdl:message name="TelefonRegexSoapOut">
+    <wsdl:part name="parameters" element="tns:TelefonRegexResponse" />
+  </wsdl:message>
+  <wsdl:message name="PorukaOdeljenjeTelefonSoapIn">
+    <wsdl:part name="parameters" element="tns:PorukaOdeljenjeTelefon" />
+  </wsdl:message>
+  <wsdl:message name="PorukaOdeljenjeTelefonSoapOut">
+    <wsdl:part name="parameters" element="tns:PorukaOdeljenjeTelefonResponse" />
+  </wsdl:message>
+  <wsdl:message name="EmailRegexSoapIn">
+    <wsdl:part name="parameters" element="tns:EmailRegex" />
+  </wsdl:message>
+  <wsdl:message name="EmailRegexSoapOut">
+    <wsdl:part name="parameters" element="tns:EmailRegexResponse" />
+  </wsdl:message>
+  <wsdl:message name="PorukaOdeljenjeEmailSoapIn">
+    <wsdl:part name="parameters" element="tns:PorukaOdeljenjeEmail" />
+  </wsdl:message>
+  <wsdl:message name="PorukaOdeljenjeEmailSoapOut">
+    <wsdl:part name="parameters" element="tns:PorukaOdeljenjeEmailResponse" />
+  </wsdl:message>
+  <wsdl:portType name="OgranicenjaServisSoap">
+    <wsdl:operation name="MinBrojPacijenata">
+      <wsdl:input message="tns:MinBrojPacijenataSoapIn" />
+      <wsdl:output message="tns:MinBrojPacijenataSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="MaxBrojPacijenata">
+      <wsdl:input message="tns:MaxBrojPacijenataSoapIn" />
+      <wsdl:output message="tns:MaxBrojPacijenataSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PorukaUcesnici">
+      <wsdl:input message="tns:PorukaUcesniciSoapIn" />
+      <wsdl:output message="tns:PorukaUcesniciSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="MaxTrajanjeDana">
+      <wsdl:input message="tns:MaxTrajanjeDanaSoapIn" />
+      <wsdl:output message="tns:MaxTrajanjeDanaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PorukaTrajanjeMax">
+      <wsdl:input message="tns:PorukaTrajanjeMaxSoapIn" />
+      <wsdl:output message="tns:PorukaTrajanjeMaxSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PorukaDatumRedosled">
+      <wsdl:input message="tns:PorukaDatumRedosledSoapIn" />
+      <wsdl:output message="tns:PorukaDatumRedosledSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PorukaDatumProslost">
+      <wsdl:input message="tns:PorukaDatumProslostSoapIn" />
+      <wsdl:output message="tns:PorukaDatumProslostSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DozvoliProslost">
+      <wsdl:input message="tns:DozvoliProslostSoapIn" />
+      <wsdl:output message="tns:DozvoliProslostSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="MinNazivDuzina">
+      <wsdl:input message="tns:MinNazivDuzinaSoapIn" />
+      <wsdl:output message="tns:MinNazivDuzinaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PorukaMinNaziv">
+      <wsdl:input message="tns:PorukaMinNazivSoapIn" />
+      <wsdl:output message="tns:PorukaMinNazivSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="MinLokacijaDuzina">
+      <wsdl:input message="tns:MinLokacijaDuzinaSoapIn" />
+      <wsdl:output message="tns:MinLokacijaDuzinaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PorukaMinLokacija">
+      <wsdl:input message="tns:PorukaMinLokacijaSoapIn" />
+      <wsdl:output message="tns:PorukaMinLokacijaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="MinPacijenataHitno">
+      <wsdl:input message="tns:MinPacijenataHitnoSoapIn" />
+      <wsdl:output message="tns:MinPacijenataHitnoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PorukaMinPacijenataHitno">
+      <wsdl:input message="tns:PorukaMinPacijenataHitnoSoapIn" />
+      <wsdl:output message="tns:PorukaMinPacijenataHitnoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="MinRedniBroj">
+      <wsdl:input message="tns:MinRedniBrojSoapIn" />
+      <wsdl:output message="tns:MinRedniBrojSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="MaxRedniBroj">
+      <wsdl:input message="tns:MaxRedniBrojSoapIn" />
+      <wsdl:output message="tns:MaxRedniBrojSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PorukaRedniBrojOpseg">
+      <wsdl:input message="tns:PorukaRedniBrojOpsegSoapIn" />
+      <wsdl:output message="tns:PorukaRedniBrojOpsegSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="MaxCena">
+      <wsdl:input message="tns:MaxCenaSoapIn" />
+      <wsdl:output message="tns:MaxCenaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PorukaCena">
+      <wsdl:input message="tns:PorukaCenaSoapIn" />
+      <wsdl:output message="tns:PorukaCenaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="KomentarObavezanZaOtkazanu">
+      <wsdl:input message="tns:KomentarObavezanZaOtkazanuSoapIn" />
+      <wsdl:output message="tns:KomentarObavezanZaOtkazanuSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PorukaKomentarOtk">
+      <wsdl:input message="tns:PorukaKomentarOtkSoapIn" />
+      <wsdl:output message="tns:PorukaKomentarOtkSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DajPravilaCenovnika">
+      <wsdl:input message="tns:DajPravilaCenovnikaSoapIn" />
+      <wsdl:output message="tns:DajPravilaCenovnikaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="JMBGDuzina">
+      <wsdl:input message="tns:JMBGDuzinaSoapIn" />
+      <wsdl:output message="tns:JMBGDuzinaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PorukaJMBG">
+      <wsdl:input message="tns:PorukaJMBGSoapIn" />
+      <wsdl:output message="tns:PorukaJMBGSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="MinStarostGodina">
+      <wsdl:input message="tns:MinStarostGodinaSoapIn" />
+      <wsdl:output message="tns:MinStarostGodinaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PorukaMinStarost">
+      <wsdl:input message="tns:PorukaMinStarostSoapIn" />
+      <wsdl:output message="tns:PorukaMinStarostSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="MaxStarostGodina">
+      <wsdl:input message="tns:MaxStarostGodinaSoapIn" />
+      <wsdl:output message="tns:MaxStarostGodinaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PorukaMaxStarost">
+      <wsdl:input message="tns:PorukaMaxStarostSoapIn" />
+      <wsdl:output message="tns:PorukaMaxStarostSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="TelefonRegex">
+      <wsdl:input message="tns:TelefonRegexSoapIn" />
+      <wsdl:output message="tns:TelefonRegexSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PorukaOdeljenjeTelefon">
+      <wsdl:input message="tns:PorukaOdeljenjeTelefonSoapIn" />
+      <wsdl:output message="tns:PorukaOdeljenjeTelefonSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="EmailRegex">
+      <wsdl:input message="tns:EmailRegexSoapIn" />
+      <wsdl:output message="tns:EmailRegexSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PorukaOdeljenjeEmail">
+      <wsdl:input message="tns:PorukaOdeljenjeEmailSoapIn" />
+      <wsdl:output message="tns:PorukaOdeljenjeEmailSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="OgranicenjaServisSoap" type="tns:OgranicenjaServisSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="MinBrojPacijenata">
+      <soap:operation soapAction="http://medicinski.rs/MinBrojPacijenata" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MaxBrojPacijenata">
+      <soap:operation soapAction="http://medicinski.rs/MaxBrojPacijenata" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaUcesnici">
+      <soap:operation soapAction="http://medicinski.rs/PorukaUcesnici" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MaxTrajanjeDana">
+      <soap:operation soapAction="http://medicinski.rs/MaxTrajanjeDana" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaTrajanjeMax">
+      <soap:operation soapAction="http://medicinski.rs/PorukaTrajanjeMax" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaDatumRedosled">
+      <soap:operation soapAction="http://medicinski.rs/PorukaDatumRedosled" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaDatumProslost">
+      <soap:operation soapAction="http://medicinski.rs/PorukaDatumProslost" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DozvoliProslost">
+      <soap:operation soapAction="http://medicinski.rs/DozvoliProslost" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MinNazivDuzina">
+      <soap:operation soapAction="http://medicinski.rs/MinNazivDuzina" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaMinNaziv">
+      <soap:operation soapAction="http://medicinski.rs/PorukaMinNaziv" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MinLokacijaDuzina">
+      <soap:operation soapAction="http://medicinski.rs/MinLokacijaDuzina" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaMinLokacija">
+      <soap:operation soapAction="http://medicinski.rs/PorukaMinLokacija" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MinPacijenataHitno">
+      <soap:operation soapAction="http://medicinski.rs/MinPacijenataHitno" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaMinPacijenataHitno">
+      <soap:operation soapAction="http://medicinski.rs/PorukaMinPacijenataHitno" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MinRedniBroj">
+      <soap:operation soapAction="http://medicinski.rs/MinRedniBroj" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MaxRedniBroj">
+      <soap:operation soapAction="http://medicinski.rs/MaxRedniBroj" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaRedniBrojOpseg">
+      <soap:operation soapAction="http://medicinski.rs/PorukaRedniBrojOpseg" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MaxCena">
+      <soap:operation soapAction="http://medicinski.rs/MaxCena" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaCena">
+      <soap:operation soapAction="http://medicinski.rs/PorukaCena" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="KomentarObavezanZaOtkazanu">
+      <soap:operation soapAction="http://medicinski.rs/KomentarObavezanZaOtkazanu" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaKomentarOtk">
+      <soap:operation soapAction="http://medicinski.rs/PorukaKomentarOtk" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DajPravilaCenovnika">
+      <soap:operation soapAction="http://medicinski.rs/DajPravilaCenovnika" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="JMBGDuzina">
+      <soap:operation soapAction="http://medicinski.rs/JMBGDuzina" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaJMBG">
+      <soap:operation soapAction="http://medicinski.rs/PorukaJMBG" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MinStarostGodina">
+      <soap:operation soapAction="http://medicinski.rs/MinStarostGodina" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaMinStarost">
+      <soap:operation soapAction="http://medicinski.rs/PorukaMinStarost" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MaxStarostGodina">
+      <soap:operation soapAction="http://medicinski.rs/MaxStarostGodina" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaMaxStarost">
+      <soap:operation soapAction="http://medicinski.rs/PorukaMaxStarost" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TelefonRegex">
+      <soap:operation soapAction="http://medicinski.rs/TelefonRegex" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaOdeljenjeTelefon">
+      <soap:operation soapAction="http://medicinski.rs/PorukaOdeljenjeTelefon" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EmailRegex">
+      <soap:operation soapAction="http://medicinski.rs/EmailRegex" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaOdeljenjeEmail">
+      <soap:operation soapAction="http://medicinski.rs/PorukaOdeljenjeEmail" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="OgranicenjaServisSoap12" type="tns:OgranicenjaServisSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="MinBrojPacijenata">
+      <soap12:operation soapAction="http://medicinski.rs/MinBrojPacijenata" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MaxBrojPacijenata">
+      <soap12:operation soapAction="http://medicinski.rs/MaxBrojPacijenata" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaUcesnici">
+      <soap12:operation soapAction="http://medicinski.rs/PorukaUcesnici" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MaxTrajanjeDana">
+      <soap12:operation soapAction="http://medicinski.rs/MaxTrajanjeDana" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaTrajanjeMax">
+      <soap12:operation soapAction="http://medicinski.rs/PorukaTrajanjeMax" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaDatumRedosled">
+      <soap12:operation soapAction="http://medicinski.rs/PorukaDatumRedosled" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaDatumProslost">
+      <soap12:operation soapAction="http://medicinski.rs/PorukaDatumProslost" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DozvoliProslost">
+      <soap12:operation soapAction="http://medicinski.rs/DozvoliProslost" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MinNazivDuzina">
+      <soap12:operation soapAction="http://medicinski.rs/MinNazivDuzina" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaMinNaziv">
+      <soap12:operation soapAction="http://medicinski.rs/PorukaMinNaziv" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MinLokacijaDuzina">
+      <soap12:operation soapAction="http://medicinski.rs/MinLokacijaDuzina" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaMinLokacija">
+      <soap12:operation soapAction="http://medicinski.rs/PorukaMinLokacija" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MinPacijenataHitno">
+      <soap12:operation soapAction="http://medicinski.rs/MinPacijenataHitno" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaMinPacijenataHitno">
+      <soap12:operation soapAction="http://medicinski.rs/PorukaMinPacijenataHitno" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MinRedniBroj">
+      <soap12:operation soapAction="http://medicinski.rs/MinRedniBroj" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MaxRedniBroj">
+      <soap12:operation soapAction="http://medicinski.rs/MaxRedniBroj" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaRedniBrojOpseg">
+      <soap12:operation soapAction="http://medicinski.rs/PorukaRedniBrojOpseg" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MaxCena">
+      <soap12:operation soapAction="http://medicinski.rs/MaxCena" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaCena">
+      <soap12:operation soapAction="http://medicinski.rs/PorukaCena" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="KomentarObavezanZaOtkazanu">
+      <soap12:operation soapAction="http://medicinski.rs/KomentarObavezanZaOtkazanu" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaKomentarOtk">
+      <soap12:operation soapAction="http://medicinski.rs/PorukaKomentarOtk" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DajPravilaCenovnika">
+      <soap12:operation soapAction="http://medicinski.rs/DajPravilaCenovnika" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="JMBGDuzina">
+      <soap12:operation soapAction="http://medicinski.rs/JMBGDuzina" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaJMBG">
+      <soap12:operation soapAction="http://medicinski.rs/PorukaJMBG" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MinStarostGodina">
+      <soap12:operation soapAction="http://medicinski.rs/MinStarostGodina" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaMinStarost">
+      <soap12:operation soapAction="http://medicinski.rs/PorukaMinStarost" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MaxStarostGodina">
+      <soap12:operation soapAction="http://medicinski.rs/MaxStarostGodina" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaMaxStarost">
+      <soap12:operation soapAction="http://medicinski.rs/PorukaMaxStarost" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TelefonRegex">
+      <soap12:operation soapAction="http://medicinski.rs/TelefonRegex" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaOdeljenjeTelefon">
+      <soap12:operation soapAction="http://medicinski.rs/PorukaOdeljenjeTelefon" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EmailRegex">
+      <soap12:operation soapAction="http://medicinski.rs/EmailRegex" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PorukaOdeljenjeEmail">
+      <soap12:operation soapAction="http://medicinski.rs/PorukaOdeljenjeEmail" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="OgranicenjaServis">
+    <wsdl:port name="OgranicenjaServisSoap" binding="tns:OgranicenjaServisSoap">
+      <soap:address location="https://localhost:44388/OgranicenjaServis.asmx" />
+    </wsdl:port>
+    <wsdl:port name="OgranicenjaServisSoap12" binding="tns:OgranicenjaServisSoap12">
+      <soap12:address location="https://localhost:44388/OgranicenjaServis.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Ogranicenja>
+
+  <!-- ======= HOSPITALIZACIJA ======= -->
+  <MinBrojPacijenata>1</MinBrojPacijenata>
+  <MaxBrojPacijenata>500</MaxBrojPacijenata>
+  <PorukaUcesnici>Broj pacijenata mora biti između 1 i 500.</PorukaUcesnici>
+
+  <MaxTrajanjeDana>365</MaxTrajanjeDana>
+  <PorukaTrajanjeMax>Hospitalizacija ne može trajati duže od 365 dana.</PorukaTrajanjeMax>
+
+  <PorukaDatumRedosled>Datum otpusta mora biti isti ili posle datuma prijema.</PorukaDatumRedosled>
+  <PorukaDatumProslost>Datum prijema ne može biti u budućnosti.</PorukaDatumProslost>
+  <DozvoliProslost>false</DozvoliProslost>
+
+  <MinNazivDuzina>5</MinNazivDuzina>
+  <PorukaMinNaziv>Naziv hospitalizacije mora imati najmanje 5 karaktera.</PorukaMinNaziv>
+
+  <MinLokacijaDuzina>3</MinLokacijaDuzina>
+  <PorukaMinLokacija>Lokacija mora imati najmanje 3 karaktera.</PorukaMinLokacija>
+
+  <MinPacijenataHitno>2</MinPacijenataHitno>
+  <PorukaMinPacijenataHitno>Hitna hospitalizacija mora imati najmanje 2 pacijenta.</PorukaMinPacijenataHitno>
+
+  <!-- ======= REALIZOVANA USLUGA ======= -->
+  <MinRedniBroj>1</MinRedniBroj>
+  <MaxRedniBroj>9999</MaxRedniBroj>
+  <PorukaRedniBrojOpseg>Redni broj usluge mora biti između 1 i 9999.</PorukaRedniBrojOpseg>
+
+  <MaxCena>9999999.99</MaxCena>
+  <PorukaCena>Cena usluge mora biti između 0 i 9.999.999,99.</PorukaCena>
+
+  <KomentarObavezanZaOtkazanu>true</KomentarObavezanZaOtkazanu>
+  <PorukaKomentarOtk>Komentar je obavezan kada je usluga otkazana.</PorukaKomentarOtk>
+
+  <!-- Pravila cenovnika (za prikaz po cenovnom razredu) -->
+  <PravilaCenovnika>
+    <Pravilo>
+      <OdCena>0</OdCena>
+      <DoCena>5000</DoCena>
+      <Opis>Osnovna usluga - standardna naplata</Opis>
+    </Pravilo>
+    <Pravilo>
+      <OdCena>5001</OdCena>
+      <DoCena>20000</DoCena>
+      <Opis>Specijalistička usluga - standardna naplata</Opis>
+    </Pravilo>
+    <Pravilo>
+      <OdCena>20001</OdCena>
+      <DoCena>9999999</DoCena>
+      <Opis>Složena intervencija - posebna odobrenja</Opis>
+    </Pravilo>
+  </PravilaCenovnika>
+
+  <!-- ======= PACIJENT ======= -->
+  <JMBGDuzina>13</JMBGDuzina>
+  <PorukaJMBG>JMBG mora sadržati tačno 13 cifara.</PorukaJMBG>
+
+  <MinStarostGodina>0</MinStarostGodina>
+  <PorukaMinStarost>Datum rodjenja nije validan.</PorukaMinStarost>
+
+  <MaxStarostGodina>120</MaxStarostGodina>
+  <PorukaMaxStarost>Pacijent ne može imati više od 120 godina.</PorukaMaxStarost>
+
+  <!-- ======= ODELJENJE ======= -->
+  <TelefonRegex>^[0-9\-\+\s\(\)]{7,20}$</TelefonRegex>
+  <PorukaOdeljenjeTelefon>Format telefona nije ispravan (npr. 021-111-222).</PorukaOdeljenjeTelefon>
+
+  <EmailRegex>^[^@\s]+@[^@\s]+\.[^@\s]+$</EmailRegex>
+  <PorukaOdeljenjeEmail>Format email adrese nije ispravan.</PorukaOdeljenjeEmail>
+
+</Ogranicenja>
